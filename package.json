@@ -1,0 +1,22 @@
+{
+  "name": "netpulse",
+  "version": "1.0.0",
+  "description": "Live TCP vs UDP network monitor: real sockets, simulated bad networks, and a React dashboard that shows how each protocol behaves.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "setup": "npm install && npm --prefix dashboard install",
+    "build": "npm --prefix dashboard run build",
+    "start": "node scripts/start-all.js",
+    "echo": "node echo-server/index.js",
+    "backend": "node backend/src/server.js",
+    "dev": "node scripts/start-all.js --dev",
+    "test": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
